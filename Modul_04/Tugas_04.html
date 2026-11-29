@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Alumni</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet_tugas_04.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+
+  <div class="halaman">
+
+    <header class="header">
+      <h1>Profil Alumni</h1>
+      <p>Fakultas Ilmu Komputer, Universitas Kuningan</p>
+    </header>
+
+    <nav class="menu" aria-label="Menu utama">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#alumni">Profil Alumni</a></li>
+      </ul>
+    </nav>
+
+    <div class="isi">
+
+      <main class="konten" id="alumni">
+        <h2>Daftar Alumni</h2>
+        <input type="search" id="cari" placeholder="Cari berdasarkan nama atau jurusan..." aria-label="Cari alumni">
+        <p class="info" id="info" aria-live="polite"></p>
+        <div class="daftar" id="daftar"></div>
+      </main>
+
+      <aside class="samping">
+        <section class="kartu">
+          <h2>Jurusan</h2>
+          <ul class="tautan" id="jurusan"></ul>
+        </section>
+      </aside>
+
+    </div>
+
+    <footer class="footer">
+      <p>&copy; 2026 Fakultas Ilmu Komputer, Universitas Kuningan</p>
+    </footer>
+
+  </div>
+
+  <script src="script_tugas_04.js"></script>
+</body>
+</html>
