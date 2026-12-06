@@ -17,6 +17,7 @@ const daftar = document.getElementById('daftar');
 const cari = document.getElementById('cari');
 const info = document.getElementById('info');
 const menuJurusan = document.getElementById('jurusan');
+const urut = document.getElementById('urut');
 let jurusanAktif = 'Semua';
 
 function buat(tag, kelas, teks) {
@@ -37,6 +38,17 @@ function tampilkan() {
     const cocokKata = a.nama.toLowerCase().includes(kata) || a.jurusan.toLowerCase().includes(kata) || a.keahlian.toLowerCase().includes(kata);
     const cocokJurusan = jurusanAktif === 'Semua' || a.jurusan === jurusanAktif;
     return cocokKata && cocokJurusan;
+
+    const pilihan = urut.value;
+if (pilihan === 'nama-az') {
+  hasil.sort(function (x, y) { return x.nama.localeCompare(y.nama); });
+} else if (pilihan === 'nama-za') {
+  hasil.sort(function (x, y) { return y.nama.localeCompare(x.nama); });
+} else if (pilihan === 'tahun-baru') {
+  hasil.sort(function (x, y) { return y.tahun - x.tahun; });
+} else if (pilihan === 'tahun-lama') {
+  hasil.sort(function (x, y) { return x.tahun - y.tahun; });
+}
   });
 
   daftar.innerHTML = '';
@@ -82,6 +94,7 @@ function buatMenuJurusan() {
 }
 
 cari.addEventListener('input', tampilkan);
+urut.addEventListener('change', tampilkan);
 
 buatMenuJurusan();
 tampilkan();
