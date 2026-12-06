@@ -10,7 +10,7 @@ const alumni = [
   { nama: 'Lousie Bridges', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
   { nama: 'James Sunderland', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
   { nama: 'Mary-Beth Gaskill', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
-  { nama: 'Connor', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
+  { nama: 'Connor', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
 ];
 
 const daftar = document.getElementById('daftar');
