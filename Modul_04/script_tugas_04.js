@@ -1,16 +1,16 @@
 const alumni = [
-  { nama: 'Arthur Morgan', jurusan: 'Teknik Informatika', tahun: 2020, pekerjaan: 'Frontend Developer di startup pendidikan' },
-  { nama: 'Rebecca Chambers', jurusan: 'Sistem Informasi', tahun: 2024, pekerjaan: 'Data Analyst di perusahaan ritel' },
-  { nama: 'Leon S Kennedy', jurusan: 'Desain Komunikasi Visual', tahun: 2024, pekerjaan: 'UI/UX Designer di agensi kreatif' },
-  { nama: 'Sherry Birkin', jurusan: 'Teknik Sipil', tahun: 2024, pekerjaan: 'Site Engineer di kontraktor bangunan' },
-  { nama: 'Nathan Drake', jurusan: 'Teknik Informatika', tahun: 2022, pekerjaan: 'Backend Developer di perusahaan fintech' },
-  { nama: 'Lara Croft', jurusan: 'Sistem Informasi', tahun: 2022, pekerjaan: 'System Analyst di instansi pemerintah daerah' },
-  { nama: 'Claire Redfield', jurusan: 'Desain Komunikasi Visual', tahun: 2024, pekerjaan: 'Motion Designer lepas' },
-  { nama: 'Ada Wong', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
-  { nama: 'Lousie Bridges', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
-  { nama: 'James Sunderland', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
-  { nama: 'Mary-Beth Gaskill', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
-  { nama: 'Connor', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
+  { nama: 'Arthur Morgan', jurusan: 'Teknik Sipil', tahun: 2020, pekerjaan: 'Project Supervisor di perusahaan konstruksi', keahlian: 'Manajemen proyek dan survei lapangan' },
+  { nama: 'Rebecca Chambers', jurusan: 'Sistem Informasi', tahun: 2022, pekerjaan: 'Data Analyst di perusahaan riset kesehatan', keahlian: 'Analisis data dan pengelolaan informasi' },
+  { nama: 'Leon S Kennedy', jurusan: 'Teknik Informatika', tahun: 2022, pekerjaan: 'Cybersecurity Analyst di lembaga pemerintahan', keahlian: 'Keamanan jaringan dan digital forensics' },
+  { nama: 'Sherry Birkin', jurusan: 'Teknik Sipil', tahun: 2024, pekerjaan: 'Site Engineer di kontraktor bangunan', keahlian: 'Perencanaan dan pengawasan konstruksi' },
+  { nama: 'Nathan Drake', jurusan: 'Teknik Informatika', tahun: 2020, pekerjaan: 'Backend Developer di perusahaan fintech', keahlian: 'Database dan pengembangan aplikasi' },
+  { nama: 'Lara Croft', jurusan: 'Sistem Informasi', tahun: 2020, pekerjaan: 'GIS Analyst di lembaga konservasi', keahlian: 'Pemetaan digital dan pengolahan data geografis' },
+  { nama: 'Claire Redfield', jurusan: 'Desain Komunikasi Visual', tahun: 2022, pekerjaan: 'Visual Designer di organisasi kemanusiaan', keahlian: 'Desain kampanye dan komunikasi visual' },
+  { nama: 'Ada Wong', jurusan: 'Teknik Informatika', tahun: 2022, pekerjaan: 'Information Security Consultant', keahlian: 'Keamanan informasi dan penetration testing' },
+  { nama: 'Lousie Bridges', jurusan: 'Sistem Informasi', tahun: 2024, pekerjaan: 'Logistics & Expedition Specialist di Drawbridge', keahlian: 'Manajemen logistik, navigasi wilayah, survival skills, pemetaan rute, penanganan situasi darurat' },
+  { nama: 'James Sunderland', jurusan: 'Sistem Informasi', tahun: 2020, pekerjaan: 'Business Analyst di perusahaan teknologi', keahlian: 'Analisis sistem, pengolahan data, problem solving' },
+  { nama: 'Mary-Beth Gaskill', jurusan: 'Desain Komunikasi Visual', tahun: 2024, pekerjaan: 'Creative Writer di perusahaan media kreatif', keahlian: 'Penulisan kreatif, storytelling, copywriting' },
+  { nama: 'Connor', jurusan: 'Teknik Informatika', tahun: 2022, pekerjaan: 'AI Systems Engineer di perusahaan teknologi', keahlian: 'Artificial Intelligence, machine learning, pemrograman, analisis algoritma' }
 ];
 
 const daftar = document.getElementById('daftar');
@@ -48,6 +48,7 @@ function tampilkan() {
       buat('span', 'label', a.jurusan),
       buat('p', '', 'Tahun lulus: ' + a.tahun),
       buat('p', '', 'Pekerjaan: ' + a.pekerjaan)
+      buat('p', '', 'Keahlian: ' + a.keahlian)
     );
     kartu.append(buat('div', 'avatar', inisial(a.nama)), teks);
     daftar.append(kartu);
