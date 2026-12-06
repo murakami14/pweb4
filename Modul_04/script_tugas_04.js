@@ -47,7 +47,7 @@ function tampilkan() {
       buat('h3', '', a.nama),
       buat('span', 'label', a.jurusan),
       buat('p', '', 'Tahun lulus: ' + a.tahun),
-      buat('p', '', 'Pekerjaan: ' + a.pekerjaan)
+      buat('p', '', 'Pekerjaan: ' + a.pekerjaan),
       buat('p', '', 'Keahlian: ' + a.keahlian)
     );
     kartu.append(buat('div', 'avatar', inisial(a.nama)), teks);
