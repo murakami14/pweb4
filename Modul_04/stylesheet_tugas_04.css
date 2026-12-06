@@ -58,6 +58,18 @@ h2 {
   margin-bottom: 12px;
 }
 
+#urut {
+  padding: 0.5rem 0.75rem;
+  margin: 0.5rem 0;
+  background: #1a1d26;
+  color: #fff;
+  border: 1px solid #333;
+  border-radius: 4px;
+  font: inherit;
+}
+
+.urut-label { margin-right: 0.5rem; }
+
 #cari {
   width: 100%;
   padding: 12px 14px;
@@ -72,7 +84,6 @@ h2 {
 
 .daftar { display: flex; flex-direction: column; gap: 14px; }
 
-/* kartu alumni */
 .alumni {
   display: flex;
   gap: 18px;
@@ -118,7 +129,6 @@ h2 {
 }
 .alumni p { color: var(--redup); font-size: 0.95rem; }
 
-/* sidebar */
 .kartu { background: var(--kartu); border: 1px solid var(--garis); border-radius: 4px; padding: 20px; }
 .kartu h2 { color: #fff; font-size: 1.2rem; }
 .tautan { list-style: none; }
