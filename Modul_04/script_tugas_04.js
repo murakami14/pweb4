@@ -34,7 +34,7 @@ function tampilkan() {
   const kata = cari.value.trim().toLowerCase();
 
   const hasil = alumni.filter(function (a) {
-    const cocokKata = a.nama.toLowerCase().includes(kata) || a.jurusan.toLowerCase().includes(kata);
+    const cocokKata = a.nama.toLowerCase().includes(kata) || a.jurusan.toLowerCase().includes(kata) || a.keahlian.toLowerCase().includes(kata);
     const cocokJurusan = jurusanAktif === 'Semua' || a.jurusan === jurusanAktif;
     return cocokKata && cocokJurusan;
   });
