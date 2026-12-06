@@ -6,11 +6,11 @@ const alumni = [
   { nama: 'Nathan Drake', jurusan: 'Teknik Informatika', tahun: 2022, pekerjaan: 'Backend Developer di perusahaan fintech' },
   { nama: 'Lara Croft', jurusan: 'Sistem Informasi', tahun: 2022, pekerjaan: 'System Analyst di instansi pemerintah daerah' },
   { nama: 'Claire Redfield', jurusan: 'Desain Komunikasi Visual', tahun: 2024, pekerjaan: 'Motion Designer lepas' },
-  { nama: 'Ada Wong', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
-  { nama: 'Lousie Bridges', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
-  { nama: 'James Sunderland', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
-  { nama: 'Mary-Beth Gaskill', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
-  { nama: 'Connor', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
+  { nama: 'Ada Wong', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
+  { nama: 'Lousie Bridges', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
+  { nama: 'James Sunderland', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
+  { nama: 'Mary-Beth Gaskill', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
+  { nama: 'Connor', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' },
 ];
 
 const daftar = document.getElementById('daftar');
