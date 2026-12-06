@@ -38,7 +38,8 @@ function tampilkan() {
     const cocokKata = a.nama.toLowerCase().includes(kata) || a.jurusan.toLowerCase().includes(kata) || a.keahlian.toLowerCase().includes(kata);
     const cocokJurusan = jurusanAktif === 'Semua' || a.jurusan === jurusanAktif;
     return cocokKata && cocokJurusan;
-
+    });
+  
     const pilihan = urut.value;
 if (pilihan === 'nama-az') {
   hasil.sort(function (x, y) { return x.nama.localeCompare(y.nama); });
@@ -49,7 +50,6 @@ if (pilihan === 'nama-az') {
 } else if (pilihan === 'tahun-lama') {
   hasil.sort(function (x, y) { return x.tahun - y.tahun; });
 }
-  });
 
   daftar.innerHTML = '';
   hasil.forEach(function (a) {
