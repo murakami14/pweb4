@@ -1,12 +1,12 @@
 const alumni = [
-  { nama: 'Arthur Morgan', jurusan: 'Teknik Informatika', tahun: 2022, pekerjaan: 'Frontend Developer di startup pendidikan' },
-  { nama: 'Rebecca Chambers', jurusan: 'Sistem Informasi', tahun: 2023, pekerjaan: 'Data Analyst di perusahaan ritel' },
-  { nama: 'Michael De Santa', jurusan: 'Desain Komunikasi Visual', tahun: 2021, pekerjaan: 'UI/UX Designer di agensi kreatif' },
-  { nama: 'Sherry Birkin', jurusan: 'Teknik Sipil', tahun: 2022, pekerjaan: 'Site Engineer di kontraktor bangunan' },
-  { nama: 'Nathan Drake', jurusan: 'Teknik Informatika', tahun: 2024, pekerjaan: 'Backend Developer di perusahaan fintech' },
-  { nama: 'Lara Croft', jurusan: 'Sistem Informasi', tahun: 2021, pekerjaan: 'System Analyst di instansi pemerintah daerah' },
-  { nama: 'Albert Wesker', jurusan: 'Desain Komunikasi Visual', tahun: 2023, pekerjaan: 'Motion Designer lepas' },
-  { nama: 'Elena Fisher', jurusan: 'Teknik Sipil', tahun: 2024, pekerjaan: 'Drafter di konsultan perencana' }
+  { nama: 'Arthur Morgan', jurusan: 'Teknik Informatika', tahun: 2020, pekerjaan: 'Frontend Developer di startup pendidikan' },
+  { nama: 'Rebecca Chambers', jurusan: 'Sistem Informasi', tahun: 2024, pekerjaan: 'Data Analyst di perusahaan ritel' },
+  { nama: 'Leon S Kennedy', jurusan: 'Desain Komunikasi Visual', tahun: 2024, pekerjaan: 'UI/UX Designer di agensi kreatif' },
+  { nama: 'Sherry Birkin', jurusan: 'Teknik Sipil', tahun: 2024, pekerjaan: 'Site Engineer di kontraktor bangunan' },
+  { nama: 'Nathan Drake', jurusan: 'Teknik Informatika', tahun: 2022, pekerjaan: 'Backend Developer di perusahaan fintech' },
+  { nama: 'Lara Croft', jurusan: 'Sistem Informasi', tahun: 2022, pekerjaan: 'System Analyst di instansi pemerintah daerah' },
+  { nama: 'Claire Redfield', jurusan: 'Desain Komunikasi Visual', tahun: 2024, pekerjaan: 'Motion Designer lepas' },
+  { nama: 'Ada Wong', jurusan: 'Teknik Sipil', tahun: 2021, pekerjaan: 'Drafter di konsultan perencana' }
 ];
 
 const daftar = document.getElementById('daftar');
