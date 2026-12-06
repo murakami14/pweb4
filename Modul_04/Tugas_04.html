@@ -31,6 +31,14 @@
       <main class="konten" id="alumni">
         <h2>Daftar Alumni</h2>
         <input type="search" id="cari" placeholder="Cari berdasarkan nama atau jurusan..." aria-label="Cari alumni">
+        <label for="urut" class="urut-label">Urutkan:</label>
+        <select id="urut" aria-label="Urutkan alumni">
+           <option value="default">Default</option>
+           <option value="nama-az">Nama (A-Z)</option>
+           <option value="nama-za">Nama (Z-A)</option>
+           <option value="tahun-baru">Tahun lulus (terbaru)</option>
+           <option value="tahun-lama">Tahun lulus (terlama)</option>
+        </select>
         <p class="info" id="info" aria-live="polite"></p>
         <div class="daftar" id="daftar"></div>
       </main>
